@@ -1,0 +1,313 @@
+{
+  "format_version": 1,
+  "version": 6,
+  "fields": {
+    "weekday": {
+      "type": "group",
+      "label": "Weekday plan",
+      "description": "Up to 10 blocks of a school or work day: an activity and its time for each. Each block runs until the next one begins. They start as a sample day: change them to your own.",
+      "fields": {
+        "activity1": {
+          "type": "string",
+          "label": "Activity 1",
+          "default": "Wake up",
+          "max_length": 20,
+          "description": "Leave an activity empty to leave its row out."
+        },
+        "time1": {
+          "type": "time",
+          "label": "Time 1",
+          "default": "07:00"
+        },
+        "activity2": {
+          "type": "string",
+          "label": "Activity 2",
+          "default": "Breakfast",
+          "max_length": 20
+        },
+        "time2": {
+          "type": "time",
+          "label": "Time 2",
+          "default": "07:30"
+        },
+        "activity3": {
+          "type": "string",
+          "label": "Activity 3",
+          "default": "School",
+          "max_length": 20
+        },
+        "time3": {
+          "type": "time",
+          "label": "Time 3",
+          "default": "08:00"
+        },
+        "activity4": {
+          "type": "string",
+          "label": "Activity 4",
+          "default": "Snack",
+          "max_length": 20
+        },
+        "time4": {
+          "type": "time",
+          "label": "Time 4",
+          "default": "15:30"
+        },
+        "activity5": {
+          "type": "string",
+          "label": "Activity 5",
+          "default": "Homework",
+          "max_length": 20
+        },
+        "time5": {
+          "type": "time",
+          "label": "Time 5",
+          "default": "16:00"
+        },
+        "activity6": {
+          "type": "string",
+          "label": "Activity 6",
+          "default": "Play",
+          "max_length": 20
+        },
+        "time6": {
+          "type": "time",
+          "label": "Time 6",
+          "default": "17:00"
+        },
+        "activity7": {
+          "type": "string",
+          "label": "Activity 7",
+          "default": "Dinner",
+          "max_length": 20
+        },
+        "time7": {
+          "type": "time",
+          "label": "Time 7",
+          "default": "18:00"
+        },
+        "activity8": {
+          "type": "string",
+          "label": "Activity 8",
+          "default": "Bath",
+          "max_length": 20
+        },
+        "time8": {
+          "type": "time",
+          "label": "Time 8",
+          "default": "19:00"
+        },
+        "activity9": {
+          "type": "string",
+          "label": "Activity 9",
+          "default": "Story",
+          "max_length": 20
+        },
+        "time9": {
+          "type": "time",
+          "label": "Time 9",
+          "default": "19:30"
+        },
+        "activity10": {
+          "type": "string",
+          "label": "Activity 10",
+          "default": "Bed",
+          "max_length": 20
+        },
+        "time10": {
+          "type": "time",
+          "label": "Time 10",
+          "default": "20:00"
+        }
+      }
+    },
+    "weekend": {
+      "type": "group",
+      "label": "Weekend plan",
+      "description": "The same, for the weekend days below. OK on the bar switches plans for one day. All activities empty: the weekday plan every day.",
+      "fields": {
+        "activity1": {
+          "type": "string",
+          "label": "Activity 1",
+          "default": "Wake up",
+          "max_length": 20,
+          "description": "Leave an activity empty to leave its row out."
+        },
+        "time1": {
+          "type": "time",
+          "label": "Time 1",
+          "default": "08:00"
+        },
+        "activity2": {
+          "type": "string",
+          "label": "Activity 2",
+          "default": "Pancakes",
+          "max_length": 20
+        },
+        "time2": {
+          "type": "time",
+          "label": "Time 2",
+          "default": "08:30"
+        },
+        "activity3": {
+          "type": "string",
+          "label": "Activity 3",
+          "default": "Park",
+          "max_length": 20
+        },
+        "time3": {
+          "type": "time",
+          "label": "Time 3",
+          "default": "09:30"
+        },
+        "activity4": {
+          "type": "string",
+          "label": "Activity 4",
+          "default": "Lunch",
+          "max_length": 20
+        },
+        "time4": {
+          "type": "time",
+          "label": "Time 4",
+          "default": "12:00"
+        },
+        "activity5": {
+          "type": "string",
+          "label": "Activity 5",
+          "default": "Quiet time",
+          "max_length": 20
+        },
+        "time5": {
+          "type": "time",
+          "label": "Time 5",
+          "default": "13:00"
+        },
+        "activity6": {
+          "type": "string",
+          "label": "Activity 6",
+          "default": "Swimming",
+          "max_length": 20
+        },
+        "time6": {
+          "type": "time",
+          "label": "Time 6",
+          "default": "14:00"
+        },
+        "activity7": {
+          "type": "string",
+          "label": "Activity 7",
+          "default": "Screen time",
+          "max_length": 20
+        },
+        "time7": {
+          "type": "time",
+          "label": "Time 7",
+          "default": "16:00"
+        },
+        "activity8": {
+          "type": "string",
+          "label": "Activity 8",
+          "default": "Dinner",
+          "max_length": 20
+        },
+        "time8": {
+          "type": "time",
+          "label": "Time 8",
+          "default": "18:00"
+        },
+        "activity9": {
+          "type": "string",
+          "label": "Activity 9",
+          "default": "Bath",
+          "max_length": 20
+        },
+        "time9": {
+          "type": "time",
+          "label": "Time 9",
+          "default": "19:00"
+        },
+        "activity10": {
+          "type": "string",
+          "label": "Activity 10",
+          "default": "Bed",
+          "max_length": 20
+        },
+        "time10": {
+          "type": "time",
+          "label": "Time 10",
+          "default": "20:00"
+        }
+      }
+    },
+    "weekend_days": {
+      "type": "enum",
+      "label": "Weekend",
+      "description": "The days the weekend plan is for. Never: it comes only with OK on the bar.",
+      "default": "satsun",
+      "options": [
+        {
+          "value": "satsun",
+          "label": "Sat Sun"
+        },
+        {
+          "value": "frisat",
+          "label": "Fri Sat"
+        },
+        {
+          "value": "never",
+          "label": "Never"
+        }
+      ]
+    },
+    "headsup": {
+      "type": "enum",
+      "label": "Heads-up",
+      "description": "How long before a change the next block turns amber, with one soft note.",
+      "default": "5",
+      "options": [
+        {
+          "value": "0",
+          "label": "Off"
+        },
+        {
+          "value": "2",
+          "label": "2 min"
+        },
+        {
+          "value": "5",
+          "label": "5 min"
+        },
+        {
+          "value": "10",
+          "label": "10 min"
+        }
+      ]
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "The chime when a block begins, the heads-up note, and a low note when the wheel turns past the first or last block.",
+      "default": true
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "default": false
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}

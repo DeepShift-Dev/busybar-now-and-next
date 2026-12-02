@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.nownext",
+  "name": "Now & Next",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "heap_size_kib": 128,
+  "description": "A Now and Next board for the family: the day's blocks in pictures.",
+  "author": "DeepShift-Dev"
+}

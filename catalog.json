@@ -1,0 +1,19 @@
+{
+  "category": "productivity",
+  "short_description": "A Now and Next board for the family: what is happening now and what comes next, in pictures, all day.",
+  "description": "Now & Next shows the family what is happening now and what comes next. A Now and Next board is a well-known visual support for young children and for anyone with ADHD: the day stops being a surprise, with no clock to race.\n\n## What it shows\n\n- **The front display**, for the room: the block happening now as a big picture and a word, and under it the next block as a small picture, its name and its time.\n- **The back display**, for whoever sits behind the bar: the whole day as a list with times, the block now lit, under a bar that shows the day's blocks in proportion.\n- **When a block begins**, a soft chime plays and the next picture moves up into the big place, the way a family moves the cards on a paper board.\n- **A few minutes before a change**, the next block turns amber and counts down its minutes, with one soft note.\n\n62 pictures are drawn for the app, from wake up, breakfast and school through homework, sport, music, the park and the beach to bath and bed. They are matched from the words you type, part of a word too: \"Swimming lesson\" gets the swim ring, \"Walk the dog\" the dog, \"Afterschool club\" the school. A word with no picture gets a plain card, and any picture can be changed on the bar.\n\n## Controls\n\n- **Start/Pause**: what's next, and how long until it begins.\n- **OK**: the other plan for today only, such as the weekend plan on a school holiday. OK again puts the usual plan back.\n- **Wheel**: look at earlier and later blocks; the board comes back to now after a few seconds.\n- **Back**: back to now, or leave the app.\n- **Hold OK**: another picture for the block shown. Turn the wheel through the pictures, then Start/Pause keeps one, for that activity in both plans.\n\nThe back display's help lines name what each control does on the screen showing. A first launch shows five short cards, one control each, with a picture of its button.\n\n## Setting up\n\nPlan the day once in the BUSY Bar's web page (the back display shows its address). Each plan has ten rows: type the activity, and under it pick its time from a clock. The rows start as a sample school day and weekend, so the bar shows a whole day from the start; change them to your own day.\n\n- **Weekday plan** and **Weekend plan**: ten rows each. Leave an activity empty to leave its row out; with one plan left empty, the other serves every day.\n- **Weekend**: the days the weekend plan is for: Sat Sun, Fri Sat, or Never.\n- **Heads-up**: how long before a change the next block turns amber: Off, 2 min, 5 min or 10 min.\n- **Sounds** and **24-hour clock**.\n- **Show tips**: the first-launch cards Once, or Always.\n\nEach block runs until the next one begins. A change shows on the bar within 5 seconds. Two rows at the same time keep the first, and the back display says which row was left out.\n\nNow & Next works offline, needs no account and sends nothing anywhere.",
+  "changelog": "First release: the day's Now and Next in 62 drawn pictures, planned in ten rows per plan with a time picker, the whole day on the back display, a chime and a move when a block begins, a heads-up before it, a look ahead with the wheel, the other plan for one day on OK, and any picture changed on the bar by holding OK.",
+  "screenshots": [
+    "screenshots/front-2.png",
+    "screenshots/front-1.png",
+    "screenshots/front-3.png",
+    "screenshots/front-4.png",
+    "screenshots/front-5.png",
+    "screenshots/front-6.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png",
+    "screenshots/back-2.png",
+    "screenshots/back-3.png"
+  ]
+}
